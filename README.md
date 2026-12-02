@@ -29,6 +29,22 @@ $ yarn build:pdf
 
 The output PDF can be styled as you like with CSS. Edit the `pdf-configs/style.css`.  
 
+### 🌐 Web 版（Cloudflare Pages）
+
+`docs/README.md` から Web 版の職務経歴書を `dist/` に生成します。デザインは `site/style.css` で調整します。ブラウザの印刷（ページ内の「PDF で保存」）で A4 の PDF にもなります。
+
+```
+$ yarn build:site
+```
+
+Cloudflare Pages での設定（初回のみ）:
+
+1. Cloudflare ダッシュボードの Workers & Pages → Create → Pages → Connect to Git で、このリポジトリを選ぶ
+2. Production branch: `master`、Build command: `yarn build:site`、Build output directory: `dist`
+3. 環境変数 `PUPPETEER_SKIP_DOWNLOAD` = `true` を追加する（PDF 用の Chromium のダウンロードを省き、ビルドを速くするため）
+
+以後は `master` に push するたびに自動で公開されます。PR ごとにプレビュー URL も発行されます。
+
 ### 🛠 Create release
 
 When you push with a `v**` tag, GitHub Actions will run the build, generate the PDF, create a Release, and register the PDF to Assets.
