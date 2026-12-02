@@ -37,10 +37,6 @@ The output PDF can be styled as you like with CSS. Edit the `pdf-configs/style.c
 $ yarn build:site
 ```
 
-- 案件の流れ・技術ごとの実務期間は、`docs/README.md` の各案件の期間と「技術」から自動で描きます
-- 冒頭の数字のうち自動で出せないものは `site/highlights.json` に書きます
-- Markdown に `<!-- figure: 名前 -->` と書くと、Web 版では `site/figures/名前.html` の図に置き換わります（GitHub と PDF には表示されません）
-
 Cloudflare Pages での設定（初回のみ）:
 
 1. Cloudflare ダッシュボードの Workers & Pages → Create → Pages → Connect to Git で、このリポジトリを選ぶ
