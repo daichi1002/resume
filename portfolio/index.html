@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>長野 大地 | Portfolio</title>
+  <meta name="description" content="Go・TypeScript を軸にしたバックエンドエンジニア、長野 大地のポートフォリオ。制作物・技術記事・経歴をまとめています。">
+  <meta property="og:title" content="長野 大地 | Portfolio">
+  <meta property="og:description" content="Go・TypeScript を軸にしたバックエンドエンジニア。AI エージェントを開発フローに組み込む仕組みづくりに取り組んでいます。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f2328'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="role">Backend Engineer · Fukuoka</p>
+      <h1>長野 大地 <span class="en">Nagano Daichi</span></h1>
+      <p class="lead">Go・TypeScript を軸に、バックエンドを中心とした Web・モバイルアプリを開発しています。いまは AI エージェントを開発フローに組み込み、チームの仕組みにすることに取り組んでいます。</p>
+      <nav class="links" aria-label="外部リンク">
+        <a class="primary" href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書を見る</a>
+        <a href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="ページ内リンク">
+    <div class="wrap">
+      <a href="#about">About</a>
+      <a href="#works">制作物</a>
+      <a href="#writing">記事</a>
+      <a href="#skills">スキル</a>
+      <a href="#career">経歴</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="about" class="block">
+      <h2>About</h2>
+      <p>福岡銀行で預金窓口・法人営業を経験したのち、2021 年に Web エンジニアへ転身しました。新規事業の立ち上げからレガシーシステムのリプレイスまで、要件定義・設計・実装・リリースを一貫して担当してきました。</p>
+      <p>現在は株式会社メンバーズでプロジェクトリーダーとして 3 名の開発チームを率いつつ、Claude Code を使った開発フローの自動化に取り組んでいます。2025 年からは K.S. ロジャース株式会社にも副業として参画しています。</p>
+
+      <div class="strengths">
+        <article>
+          <h3>AI エージェントを開発フローに組み込む</h3>
+          <p>OpenSpec で仕様を固めた後の「実装 → レビュー → PR 作成」を Claude Code のルーティーンで定期実行する仕組みを構築しました。</p>
+        </article>
+        <article>
+          <h3>課題の整理からリリースまで一貫して担う</h3>
+          <p>「ユーザーの声を集めたい」という要望から、調査・提案、要件定義、アプリ・サーバー双方の実装まで担当しました。</p>
+        </article>
+        <article>
+          <h3>運用・保守を見据えたバックエンド設計</h3>
+          <p>プッシュ通知の送信キューを SQS（DLQ 併用）へ移し、DDD・クリーンアーキテクチャで責務を分離してきました。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="works" class="block">
+      <h2>制作物</h2>
+      <p class="note">個人で作り、公開しているものです。</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Tech Digest</h3>
+          <p>無料の情報源と Claude Code で、毎朝テックニュースを集める個人用サイト。GitHub Actions が Hacker News・Zenn・GitHub Trending などから候補を集め、Claude Code のルーティーンが重複統合・分類・採点・日本語要約をして PR を作り、GitHub Pages へ公開します。PWA とプッシュ通知にも対応しています。</p>
+          <ul class="tags"><li>Python</li><li>GitHub Actions</li><li>Claude Code</li><li>PWA</li></ul>
+          <p class="card-links">
+            <a href="https://daichi1002.github.io/tech-digest/" target="_blank" rel="noopener">サイト</a>
+            <a href="https://github.com/daichi1002/tech-digest" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://zenn.dev/daichi1002/articles/ff0b7fe527a8a2" target="_blank" rel="noopener">解説記事</a>
+          </p>
+        </article>
+        <article class="card">
+          <h3>agent-skills</h3>
+          <p>自作のエージェントスキル集。Agent Skills 形式なので、Claude Code 以外のエージェント（Codex CLI、Cursor、Gemini CLI など）でも使えます。新人エンジニア向けに、大きな図と少ない文章の HTML で説明するスキルを公開しています。</p>
+          <ul class="tags"><li>Claude Code</li><li>Agent Skills</li></ul>
+          <p class="card-links">
+            <a href="https://github.com/daichi1002/agent-skills" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+        <article class="card">
+          <h3>ツーリングスポット</h3>
+          <p>バイク乗りのためのスポット共有モバイルアプリ。地図上でスポットをカテゴリ別に表示し、写真つきの投稿やレビューができます。</p>
+          <ul class="tags"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>Supabase</li></ul>
+          <p class="card-links">
+            <a href="https://github.com/daichi1002/touring-app" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="writing" class="block">
+      <h2>記事</h2>
+      <p class="note">Zenn で、業務で扱った設計や開発の進め方について書いています。</p>
+      <ul class="articles">
+        <li><time>2026.10</time><a href="https://zenn.dev/daichi1002/articles/feeb4b63aac7d3" target="_blank" rel="noopener">Jira と Claude Code ルーティーンで自動実装フローを作った</a></li>
+        <li><time>2026.09</time><a href="https://zenn.dev/daichi1002/articles/b5bc95c172e1fb" target="_blank" rel="noopener">OpenSpec での開発フローを作った話</a></li>
+        <li><time>2026.04</time><a href="https://zenn.dev/daichi1002/articles/ca7f7b1f1ef506" target="_blank" rel="noopener">Claude Code 導入時に個人的に実施したこと</a></li>
+        <li><time>2026.03</time><a href="https://zenn.dev/daichi1002/articles/06d63aa6ef6647" target="_blank" rel="noopener">SQS → Lambda → SNS → FCM でモバイルプッシュ通知を配信する構成について</a></li>
+        <li><time>2026.01</time><a href="https://zenn.dev/daichi1002/articles/6cf5ad6d747caa" target="_blank" rel="noopener">ポーリング型 JOB 実行システムについて</a></li>
+        <li><time>2025.09</time><a href="https://zenn.dev/daichi1002/articles/5383007c9b0d2f" target="_blank" rel="noopener">Auth0 を使用した認証について</a></li>
+        <li><time>2025.05</time><a href="https://zenn.dev/daichi1002/articles/01cebba975df35" target="_blank" rel="noopener">コマンド・クエリ責務分離（CQRS）について</a></li>
+        <li><time>2025.04</time><a href="https://zenn.dev/daichi1002/articles/56315de7e29466" target="_blank" rel="noopener">クリーンアーキテクチャの依存逆転の原則</a></li>
+        <li><time>2025.01</time><a href="https://zenn.dev/daichi1002/articles/84663eb96527e5" target="_blank" rel="noopener">スクラム開発 × オフショアチームで失敗した話</a></li>
+      </ul>
+      <p class="more"><a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">すべての記事を Zenn で見る →</a></p>
+    </section>
+
+    <section id="skills" class="block">
+      <h2>スキル</h2>
+      <dl class="skills">
+        <div><dt>言語</dt><dd><span class="main">Go</span><span class="main">TypeScript</span><span>Ruby</span><span>PHP</span></dd></div>
+        <div><dt>バックエンド</dt><dd><span class="main">NestJS</span><span class="main">tRPC</span><span>Ruby on Rails</span><span>Laravel</span><span>GraphQL</span></dd></div>
+        <div><dt>フロントエンド</dt><dd><span class="main">React Native</span><span class="main">Expo</span><span>Next.js</span><span>Vue.js</span><span>Nuxt.js</span></dd></div>
+        <div><dt>インフラ・DB</dt><dd><span class="main">AWS</span><span class="main">Terraform</span><span class="main">Docker</span><span class="main">MySQL</span><span class="main">PostgreSQL</span><span>GCP</span></dd></div>
+        <div><dt>AI 開発支援</dt><dd><span class="main">Claude Code</span><span class="main">OpenSpec</span><span>Cursor</span></dd></div>
+      </dl>
+      <p class="legend"><span class="main">濃い色</span> 主に使用　<span>薄い色</span> 経験あり</p>
+    </section>
+
+    <section id="career" class="block">
+      <h2>経歴</h2>
+      <ol class="career">
+        <li>
+          <time>2025.02 – 現在</time>
+          <div><h3>K.S. ロジャース株式会社（副業）</h3><p>バックエンドエンジニアとして、中古車オークションシステムのリプレイス（Go）と、IP 権利取引プラットフォームの新規開発（Laravel）を担当。</p></div>
+        </li>
+        <li>
+          <time>2023.04 – 現在</time>
+          <div><h3>株式会社メンバーズ</h3><p>会員・ポイントアプリ開発のプロジェクトリーダー（3 名）。電力アプリ、海外向けデリバリー事業、医療系システムなどのバックエンド・アプリ開発を担当。</p></div>
+        </li>
+        <li>
+          <time>2021.02 – 2023.03</time>
+          <div><h3>株式会社Vitalize</h3><p>キャッシュレス決済サービス、見積書作成システム、ハウスクリーニングサービス基幹システムの開発を担当。</p></div>
+        </li>
+        <li>
+          <time>2017.04 – 2020.09</time>
+          <div><h3>株式会社福岡銀行</h3><p>預金窓口業務と法人営業を担当。</p></div>
+        </li>
+      </ol>
+      <p class="more"><a href="https://resume-au9.pages.dev" target="_blank" rel="noopener">案件ごとの詳細は職務経歴書へ →</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 長野 大地</p>
+    </div>
+  </footer>
+</body>
+</html>
