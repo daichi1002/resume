@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>daichi works | 長野 大地の制作物</title>
+  <title>Works | Nagano Daichi</title>
   <meta name="description" content="バックエンドエンジニア 長野 大地の制作物ギャラリー。毎朝 AI がニュースを選ぶ Tech Digest、エージェントスキル集、ツーリングスポット共有アプリなど。">
   <meta property="og:title" content="daichi works">
   <meta property="og:description" content="思いついたら、つくって、毎日つかう。長野 大地の制作物ギャラリーです。">
@@ -20,33 +20,22 @@
 
   <header class="nav">
     <div class="wrap nav-inner">
-      <a class="logo" href="#top">daichi<span>.</span>works</a>
-      <nav aria-label="作品">
-        <a href="#tech-digest">Tech Digest</a>
-        <a href="#agent-skills">agent-skills</a>
-        <a href="#touring">ツーリングスポット</a>
-        <a href="#hp">My HP</a>
+      <a class="logo" href="#top" aria-label="トップへ">d<span>.</span></a>
+      <nav aria-label="リンク">
+        <a href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
+        <a href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書</a>
       </nav>
     </div>
   </header>
 
   <section id="top" class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <h1><span class="line">Works</span></h1>
-        <p class="name">長野 大地 <span>Backend Engineer</span></p>
-        <div class="cta">
-          <a class="btn" href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
-          <a class="btn" href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書</a>
-        </div>
-      </div>
-
-      <div class="collage" aria-hidden="true">
-        <div class="tile t1"><b>Tech Digest</b><span class="bar" style="--w:86%"></span><span class="bar" style="--w:62%"></span><span class="bar" style="--w:74%"></span><em>今朝のダイジェスト</em></div>
-        <div class="tile t2"><code>/eli-junior</code><div class="mini-boxes"><i></i><i></i><i></i></div></div>
-        <div class="tile t3"><span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M6 50 C 26 10, 46 56, 66 24 S 92 14, 96 6"/></svg></div>
-        <div class="tile t4"><code>$ go run .</code><div class="contrib"></div></div>
+    <div class="wrap">
+      <div class="bento">
+        <a class="tile t1" href="#tech-digest"><span class="tl">Tech Digest</span><div class="tile-art"><div class="row"><b class="sc s9">9</b><span class="bar" style="--w:86%"></span></div><div class="row"><b class="sc s8">8</b><span class="bar" style="--w:64%"></span></div><div class="row"><b class="sc s7">7</b><span class="bar" style="--w:76%"></span></div><div class="row"><b class="sc s6">6</b><span class="bar" style="--w:56%"></span></div><div class="row"><b class="sc s5">5</b><span class="bar" style="--w:70%"></span></div></div><span class="ping">🔔</span></a>
+        <a class="tile t2" href="#agent-skills"><span class="tl">agent-skills</span><div class="tile-art"><code>/eli-junior</code><div class="mini-boxes"><i></i><i></i><i></i></div></div></a>
+        <a class="tile t3" href="#touring"><span class="tl">ツーリングスポット</span><span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M6 50 C 26 10, 46 56, 66 24 S 92 14, 96 6"/></svg></a>
+        <a class="tile t4" href="#hp"><span class="tl">My HP</span><div class="tile-art"><code>$ go run .</code><div class="contrib"></div></div></a>
       </div>
     </div>
   </section>
@@ -198,7 +187,7 @@
 
       // GitHub の草っぽい模様
       const c = document.querySelector(".contrib");
-      c.innerHTML = Array.from({ length: 70 }, (_, i) => `<i style="opacity:${[0.15, 0.35, 0.6, 0.9][(i * 7 + (i % 5) * 3) % 4]}"></i>`).join("");
+      c.innerHTML = Array.from({ length: 60 }, (_, i) => `<i style="opacity:${[0.15, 0.35, 0.6, 0.9][(i * 7 + (i % 5) * 3) % 4]}"></i>`).join("");
     }
   </script>
 </body>
