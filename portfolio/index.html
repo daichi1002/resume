@@ -33,16 +33,12 @@
   <section id="top" class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="kicker"><span class="dot"></span>Works by Nagano Daichi</p>
-        <h1>
-          <span class="line">思いついたら、つくって、</span>
-          <span class="line grad">毎日つかう。</span>
-        </h1>
-        <p class="lead">福岡のバックエンドエンジニア、長野 大地の制作物ギャラリーです。毎朝届くニュースサイトから、エージェントのスキル、バイク仲間のための地図アプリまで。Claude Code を相棒に、自分の「あったらいいな」を形にしています。</p>
+        <h1><span class="line">Works</span></h1>
+        <p class="name">長野 大地 <span>Backend Engineer</span></p>
         <div class="cta">
-          <a class="btn primary" href="#tech-digest">作品を見る <span aria-hidden="true">↓</span></a>
           <a class="btn" href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
+          <a class="btn" href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書</a>
         </div>
       </div>
 
@@ -73,25 +69,14 @@
           <div class="toast"><b>🔔</b> 今朝のテックニュースが届きました</div>
         </div>
         <div class="copy reveal">
-          <p class="no">01 · Featured</p>
+          <p class="no">01</p>
           <h2>Tech Digest</h2>
-          <p class="catch">毎朝、AI が選んだテックニュースが届く。</p>
-          <p>情報収集に毎朝時間を取られるのが悩みでした。Hacker News・Zenn・GitHub Trending などから候補を自動で集め、Claude Code が重複をまとめて 1〜10 で採点し、日本語で要約。自分専用のニュースサイトとして毎朝公開されます。</p>
-          <ol class="flow">
-            <li><b>収集</b><span>GitHub Actions</span></li>
-            <li><b>選別・要約</b><span>Claude Code ルーティーン</span></li>
-            <li><b>公開</b><span>PR → GitHub Pages</span></li>
-          </ol>
-          <ul class="points">
-            <li>API 課金なし。Claude Code のサブスク枠と無料の情報源だけで動く</li>
-            <li>main はブランチ保護。AI は PR を出すだけで、取り込みは Actions が担当</li>
-            <li>PWA 対応。ホーム画面に追加でき、毎朝プッシュ通知が届く</li>
-          </ul>
+          <p class="catch">毎朝、AI が選んだニュースが届く。</p>
           <ul class="tags"><li>Python</li><li>GitHub Actions</li><li>Claude Code</li><li>PWA</li><li>Web Push</li></ul>
           <p class="links">
             <a class="btn primary" href="https://daichi1002.github.io/tech-digest/" target="_blank" rel="noopener">サイトを見る ↗</a>
             <a class="btn" href="https://github.com/daichi1002/tech-digest" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn" href="https://zenn.dev/daichi1002/articles/ff0b7fe527a8a2" target="_blank" rel="noopener">作った話（Zenn）</a>
+            <a class="btn" href="https://zenn.dev/daichi1002/articles/ff0b7fe527a8a2" target="_blank" rel="noopener">Zenn</a>
           </p>
         </div>
       </div>
@@ -114,12 +99,7 @@
         <div class="copy reveal">
           <p class="no">02</p>
           <h2>agent-skills</h2>
-          <p class="catch">新人さんに、図で伝える AI スキル。</p>
-          <p>自作のエージェントスキル集です。公開中の <code>eli-junior</code> は、新人エンジニア向けに「大きな図と少ない文章」の HTML で説明してくれるスキル。<code>/eli-junior このリポジトリの全体構造</code> のように呼び出します。</p>
-          <ul class="points">
-            <li>Agent Skills 形式（SKILL.md）なので、Claude Code・Codex CLI・Cursor・Gemini CLI で使える</li>
-            <li>Claude Code ではプラグインのマーケットプレイスから 2 行でインストール</li>
-          </ul>
+          <p class="catch">新人さんに図で説明する AI スキル。</p>
           <ul class="tags"><li>Claude Code</li><li>Agent Skills</li><li>Plugin</li></ul>
           <p class="links">
             <a class="btn primary" href="https://github.com/daichi1002/agent-skills" target="_blank" rel="noopener">GitHub ↗</a>
@@ -147,16 +127,11 @@
           <p class="no">03</p>
           <h2>ツーリングスポット</h2>
           <p class="catch">走りたくなる場所を、地図でシェア。</p>
-          <p>バイク乗りのためのスポット共有モバイルアプリです。地図上にスポットをカテゴリ別のピンで表示し、写真つきで投稿したり、星評価とコメントでレビューしたりできます。</p>
-          <ul class="points">
-            <li>地図・スポット一覧・詳細・プロフィールの 4 画面。カテゴリで絞り込み</li>
-            <li>認証・DB・画像保存は Supabase。状態管理は Zustand、フォームは React Hook Form + Zod</li>
-          </ul>
           <ul class="tags"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>Supabase</li><li>Zustand</li></ul>
           <p class="links">
             <a class="btn primary" href="https://github.com/daichi1002/touring-app" target="_blank" rel="noopener">GitHub ↗</a>
           </p>
-          <p class="sample">※ 左の画面はイメージです。</p>
+          <p class="sample">※ 画面はイメージ</p>
         </div>
       </div>
     </section>
@@ -175,36 +150,19 @@
           </div>
         </div>
         <div class="copy reveal">
-          <p class="no">04 · はじめての個人開発</p>
+          <p class="no">04</p>
           <h2>My HP</h2>
-          <p class="catch">エンジニア 2 年目、最初のポートフォリオ。</p>
-          <p>フロントを Nuxt 3、API を Go で書いた自己紹介サイト。1 時間に 1 回のバッチで GitHub API と連携し、リポジトリ情報を取り込みます。HTTPS 化まで自分で行いました。</p>
+          <p class="catch">最初のポートフォリオ。</p>
           <ul class="tags"><li>Go</li><li>Nuxt 3</li><li>GitHub API</li></ul>
           <p class="links">
             <a class="btn primary" href="https://github.com/daichi1002/hp" target="_blank" rel="noopener">GitHub ↗</a>
-            <a class="btn" href="https://zenn.dev/daichi1002/articles/3d33705e33f877" target="_blank" rel="noopener">作った話（Zenn）</a>
+            <a class="btn" href="https://zenn.dev/daichi1002/articles/3d33705e33f877" target="_blank" rel="noopener">Zenn</a>
           </p>
         </div>
       </div>
     </section>
 
-    <!-- about -->
-    <section class="block">
-      <div class="wrap">
-        <div class="about reveal">
-          <div>
-            <p class="no">About</p>
-            <h2>長野 大地 <small>Nagano Daichi</small></h2>
-            <p>銀行員から 2021 年に Web エンジニアへ。仕事では Go・TypeScript でバックエンドとモバイルアプリをつくり、Claude Code を使った開発フローの自動化に取り組んでいます。つくる過程は Zenn に書いています。</p>
-          </div>
-          <div class="about-links">
-            <a class="btn primary big" href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書を見る →</a>
-            <a class="btn" href="https://github.com/daichi1002?tab=repositories" target="_blank" rel="noopener">GitHub のリポジトリ一覧</a>
-            <a class="btn" href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn の記事</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    
   </main>
 
   <footer class="footer"><div class="wrap">© Nagano Daichi</div></footer>

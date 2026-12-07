@@ -217,3 +217,11 @@ h1 .line + .line { animation-delay: .15s; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   h1 .line, .lead, .cta, .collage, .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* minimal hero */
+.hero h1 { font-family: "Inter", sans-serif; font-size: clamp(64px, 11vw, 140px); font-weight: 800; letter-spacing: -.05em; line-height: .95; background: linear-gradient(100deg, #fff 30%, var(--cyan) 70%, var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.name { margin: 18px 0 0; font-size: 18px; font-weight: 700; opacity: 0; animation: rise .9s .3s forwards; }
+.name span { margin-left: 10px; color: var(--muted); font-size: 14px; font-weight: 400; }
+.catch { margin-bottom: 0; }
+.work { padding: 90px 0; }
+@media (max-width: 560px) { .hero h1 { font-size: 22vw; } }
