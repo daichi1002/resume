@@ -4,190 +4,97 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Works | Nagano Daichi</title>
-  <meta name="description" content="バックエンドエンジニア 長野 大地の制作物ギャラリー。毎朝 AI がニュースを選ぶ Tech Digest、エージェントスキル集、ツーリングスポット共有アプリなど。">
-  <meta property="og:title" content="daichi works">
-  <meta property="og:description" content="思いついたら、つくって、毎日つかう。長野 大地の制作物ギャラリーです。">
+  <meta name="description" content="長野 大地の制作物。おやばん、Tech Digest、訪問リハビリの評価レポート。">
+  <meta property="og:title" content="Works | Nagano Daichi">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#0b0d14">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300d4ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='800' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div></div>
-
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="logo" href="#top" aria-label="トップへ">d<span>.</span></a>
-      <nav aria-label="リンク">
-        <a href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
-        <a href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書</a>
-      </nav>
-    </div>
+  <header class="top">
+    <a class="mark" href="#" aria-label="トップへ"><i></i></a>
+    <nav>
+      <a href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
+      <a href="https://resume-au9.pages.dev" target="_blank" rel="noopener">Resume</a>
+    </nav>
   </header>
 
-  <section id="top" class="hero">
-    <div class="wrap">
-      <div class="bento">
-        <a class="tile t1" href="#tech-digest"><span class="tl">Tech Digest</span><div class="tile-art"><div class="row"><b class="sc s9">9</b><span class="bar" style="--w:86%"></span></div><div class="row"><b class="sc s8">8</b><span class="bar" style="--w:64%"></span></div><div class="row"><b class="sc s7">7</b><span class="bar" style="--w:76%"></span></div><div class="row"><b class="sc s6">6</b><span class="bar" style="--w:56%"></span></div><div class="row"><b class="sc s5">5</b><span class="bar" style="--w:70%"></span></div></div><span class="ping">🔔</span></a>
-        <a class="tile t2" href="#agent-skills"><span class="tl">agent-skills</span><div class="tile-art"><code>/eli-junior</code><div class="mini-boxes"><i></i><i></i><i></i></div></div></a>
-        <a class="tile t3" href="#touring"><span class="tl">ツーリングスポット</span><span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M6 50 C 26 10, 46 56, 66 24 S 92 14, 96 6"/></svg></a>
-        <a class="tile t4" href="#hp"><span class="tl">My HP</span><div class="tile-art"><code>$ go run .</code><div class="contrib"></div></div></a>
-      </div>
-    </div>
+  <section class="lineup" aria-label="作品一覧">
+    <a class="pick" href="#oyaban" style="--tint:#e8f1fb">
+      <span class="phone"><img src="img/oyaban-mobile.webp" alt="おやばんのスマホ画面" width="780" height="1688"></span>
+      <span class="cap">おやばん</span>
+    </a>
+    <a class="pick mid" href="#digest" style="--tint:#efe9df">
+      <span class="phone"><img src="img/digest-mobile.webp" alt="Tech Digest のスマホ画面" width="780" height="1688"></span>
+      <span class="cap">Tech Digest</span>
+    </a>
+    <a class="pick" href="#care" style="--tint:#fdf1e2">
+      <span class="phone"><img src="img/care-mobile.webp" alt="訪問リハビリのサイトのスマホ画面" width="780" height="1688"></span>
+      <span class="cap">訪問リハビリ評価</span>
+    </a>
   </section>
 
   <main>
-    <!-- Tech Digest -->
-    <section id="tech-digest" class="work">
-      <div class="wrap work-inner">
-        <div class="shot reveal">
-          <div class="window">
-            <div class="win-bar"><i></i><i></i><i></i><span>daichi1002.github.io/tech-digest</span></div>
-            <div class="digest">
-              <p class="digest-date">今朝のダイジェスト</p>
-              <div class="news"><span class="score s9">9</span><div><span class="cat ai">AI</span><span class="l" style="--w:88%"></span><span class="l short" style="--w:60%"></span></div></div>
-              <div class="news"><span class="score s8">8</span><div><span class="cat be">Backend</span><span class="l" style="--w:76%"></span><span class="l short" style="--w:52%"></span></div></div>
-              <div class="news"><span class="score s7">7</span><div><span class="cat infra">Infra</span><span class="l" style="--w:82%"></span><span class="l short" style="--w:44%"></span></div></div>
-              <div class="news"><span class="score s6">6</span><div><span class="cat arch">Tools</span><span class="l" style="--w:70%"></span><span class="l short" style="--w:56%"></span></div></div>
-            </div>
-          </div>
-          <div class="toast"><b>🔔</b> 今朝のテックニュースが届きました</div>
-        </div>
-        <div class="copy reveal">
-          <p class="no">01</p>
-          <h2>Tech Digest</h2>
-          <p class="catch">毎朝、AI が選んだニュースが届く。</p>
-          <ul class="tags"><li>Python</li><li>GitHub Actions</li><li>Claude Code</li><li>PWA</li><li>Web Push</li></ul>
-          <p class="links">
-            <a class="btn primary" href="https://daichi1002.github.io/tech-digest/" target="_blank" rel="noopener">サイトを見る ↗</a>
-            <a class="btn" href="https://github.com/daichi1002/tech-digest" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn" href="https://zenn.dev/daichi1002/articles/ff0b7fe527a8a2" target="_blank" rel="noopener">Zenn</a>
-          </p>
-        </div>
+    <section id="oyaban" class="work" style="--bg:#e8f1fb;--ac:#2f6fb2">
+      <div class="stage reveal">
+        <figure class="browser"><span class="bar"><i></i><i></i><i></i><em>oyaban.app</em></span><img src="img/oyaban-desktop.webp" alt="おやばんのトップページ" width="1280" height="800" loading="lazy"></figure>
+        <figure class="phone small"><img src="img/oyaban-mobile.webp" alt="" width="780" height="1688" loading="lazy"></figure>
+      </div>
+      <div class="meta reveal">
+        <span class="no">01</span>
+        <h2>おやばん</h2>
+        <p>離れて暮らす親の詐欺対策を、子どもが LINE で見守る。</p>
+        <ul><li>Cloudflare Workers</li><li>Hono</li><li>React</li><li>D1</li><li>Queues</li><li>LINE API</li><li>Claude API</li></ul>
+        <a class="go" href="https://oyaban.app/" target="_blank" rel="noopener">サイトを見る <span>↗</span></a>
       </div>
     </section>
 
-    <!-- agent-skills -->
-    <section id="agent-skills" class="work alt">
-      <div class="wrap work-inner">
-        <div class="shot reveal">
-          <div class="window term">
-            <div class="win-bar"><i></i><i></i><i></i><span>claude</span></div>
-            <pre class="term-body" id="term"></pre>
-          </div>
-          <div class="diagram">
-            <div class="node big">このリポジトリ</div>
-            <div class="arrows"><i></i><i></i><i></i></div>
-            <div class="nodes"><div class="node">API</div><div class="node">DB</div><div class="node">アプリ</div></div>
-          </div>
-        </div>
-        <div class="copy reveal">
-          <p class="no">02</p>
-          <h2>agent-skills</h2>
-          <p class="catch">新人さんに図で説明する AI スキル。</p>
-          <ul class="tags"><li>Claude Code</li><li>Agent Skills</li><li>Plugin</li></ul>
-          <p class="links">
-            <a class="btn primary" href="https://github.com/daichi1002/agent-skills" target="_blank" rel="noopener">GitHub ↗</a>
-          </p>
-        </div>
+    <section id="digest" class="work flip" style="--bg:#efe9df;--ac:#c23a1d">
+      <div class="stage reveal">
+        <figure class="browser"><span class="bar"><i></i><i></i><i></i><em>daichi1002.github.io/tech-digest</em></span><img src="img/digest-desktop.webp" alt="Tech Digest のトップページ" width="1280" height="800" loading="lazy"></figure>
+        <figure class="phone small"><img src="img/digest-mobile.webp" alt="" width="780" height="1688" loading="lazy"></figure>
+      </div>
+      <div class="meta reveal">
+        <span class="no">02</span>
+        <h2>Tech Digest</h2>
+        <p>毎朝、AI が選んだテックニュースが届く。</p>
+        <ul><li>Python</li><li>GitHub Actions</li><li>Claude Code</li><li>PWA</li></ul>
+        <a class="go" href="https://daichi1002.github.io/tech-digest/" target="_blank" rel="noopener">サイトを見る <span>↗</span></a>
+        <a class="go sub" href="https://github.com/daichi1002/tech-digest" target="_blank" rel="noopener">GitHub <span>↗</span></a>
       </div>
     </section>
 
-    <!-- touring -->
-    <section id="touring" class="work">
-      <div class="wrap work-inner">
-        <div class="shot reveal">
-          <div class="phone">
-            <div class="notch"></div>
-            <div class="map">
-              <div class="chips"><span class="on">すべて</span><span>絶景</span><span>グルメ</span><span>休憩</span></div>
-              <span class="mpin m1"></span><span class="mpin m2"></span><span class="mpin m3"></span><span class="mpin m4"></span>
-              <svg viewBox="0 0 100 160" preserveAspectRatio="none"><path d="M10 150 C 30 110, 70 120, 55 80 S 30 40, 85 12"/></svg>
-              <div class="sheet"><b>阿蘇ミルクロード</b><span>★★★★★ · 絶景</span></div>
-              <span class="fab">＋</span>
-            </div>
-          </div>
-        </div>
-        <div class="copy reveal">
-          <p class="no">03</p>
-          <h2>ツーリングスポット</h2>
-          <p class="catch">走りたくなる場所を、地図でシェア。</p>
-          <ul class="tags"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>Supabase</li><li>Zustand</li></ul>
-          <p class="links">
-            <a class="btn primary" href="https://github.com/daichi1002/touring-app" target="_blank" rel="noopener">GitHub ↗</a>
-          </p>
-          <p class="sample">※ 画面はイメージ</p>
-        </div>
+    <section id="care" class="work" style="--bg:#fdf1e2;--ac:#d9771c">
+      <div class="stage reveal">
+        <figure class="browser"><span class="bar"><i></i><i></i><i></i><em>レポートの見本</em></span><img src="img/care-report.webp" alt="評価レポートの見本" width="1280" height="800" loading="lazy"></figure>
+        <figure class="phone small"><img src="img/care-mobile.webp" alt="" width="780" height="1688" loading="lazy"></figure>
+      </div>
+      <div class="meta reveal">
+        <span class="no">03</span>
+        <h2>訪問リハビリ<wbr>評価</h2>
+        <p>訪問先のスマホで評価を記録し、前回と比べたレポートに。</p>
+        <ul><li>Cloudflare Workers</li><li>Hono</li><li>React</li><li>D1</li><li>Drizzle</li><li>Tailwind CSS</li></ul>
+        <a class="go" href="https://care-visit-lp.apps-1002.workers.dev/report/" target="_blank" rel="noopener">レポートの見本 <span>↗</span></a>
       </div>
     </section>
-
-    <!-- hp -->
-    <section id="hp" class="work alt">
-      <div class="wrap work-inner">
-        <div class="shot reveal">
-          <div class="window">
-            <div class="win-bar"><i></i><i></i><i></i><span>My HP</span></div>
-            <div class="hp">
-              <div class="hp-head"><span class="avatar"></span><div><span class="l" style="--w:120px"></span><span class="l short" style="--w:80px"></span></div></div>
-              <div class="repos"><span></span><span></span><span></span><span></span></div>
-              <p class="cron">⏱ 1 時間ごとに GitHub API と同期</p>
-            </div>
-          </div>
-        </div>
-        <div class="copy reveal">
-          <p class="no">04</p>
-          <h2>My HP</h2>
-          <p class="catch">最初のポートフォリオ。</p>
-          <ul class="tags"><li>Go</li><li>Nuxt 3</li><li>GitHub API</li></ul>
-          <p class="links">
-            <a class="btn primary" href="https://github.com/daichi1002/hp" target="_blank" rel="noopener">GitHub ↗</a>
-            <a class="btn" href="https://zenn.dev/daichi1002/articles/3d33705e33f877" target="_blank" rel="noopener">Zenn</a>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    
   </main>
 
-  <footer class="footer"><div class="wrap">© Nagano Daichi</div></footer>
+  <footer class="end">
+    <a href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
+    <a href="https://resume-au9.pages.dev" target="_blank" rel="noopener">Resume</a>
+  </footer>
 
   <script>
     {
-      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-      // agent-skills のターミナル
-      const term = document.getElementById("term");
-      const cmd = "/eli-junior このリポジトリの全体構造";
-      const after = ['<span class="dim">● リポジトリを読んでいます…</span>', '<span class="ok">✓ 全体像を図にしました</span>', '<span class="ok">✓ explain.html を書き出しました</span>'];
-      const show = (k, n) => {
-        term.innerHTML = `<span class="p">&gt; </span><span class="cmd">${cmd.slice(0, k)}</span>${k < cmd.length || n === 0 ? '<i class="caret"></i>' : ""}` + after.slice(0, n).map((l) => "\n" + l).join("");
-      };
-      if (reduce) { show(cmd.length, after.length); } else {
-        let k = 0, n = 0;
-        const tick = () => {
-          if (k <= cmd.length) { show(k++, 0); setTimeout(tick, 60); }
-          else if (n < after.length) { show(cmd.length, ++n); setTimeout(tick, 700); }
-          else setTimeout(() => { k = 0; n = 0; tick(); }, 3500);
-        };
-        const start = new IntersectionObserver((es) => { if (es[0].isIntersecting) { tick(); start.disconnect(); } });
-        start.observe(term);
-        show(0, 0);
-      }
-
-      // スクロールで表示
       const io = new IntersectionObserver((es) => es.forEach((e) => {
         if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-      }), { threshold: 0.12 });
+      }), { threshold: 0.15 });
       document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-
-      // GitHub の草っぽい模様
-      const c = document.querySelector(".contrib");
-      c.innerHTML = Array.from({ length: 60 }, (_, i) => `<i style="opacity:${[0.15, 0.35, 0.6, 0.9][(i * 7 + (i % 5) * 3) % 4]}"></i>`).join("");
     }
   </script>
 </body>
