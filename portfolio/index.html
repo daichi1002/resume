@@ -3,150 +3,281 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>長野 大地 | Portfolio</title>
-  <meta name="description" content="Go・TypeScript を軸にしたバックエンドエンジニア、長野 大地のポートフォリオ。制作物・技術記事・経歴をまとめています。">
+  <title>長野 大地 | AI エージェントと走るバックエンドエンジニア</title>
+  <meta name="description" content="Go・TypeScript を軸にしたバックエンドエンジニア、長野 大地のポートフォリオ。AI エージェントを開発フローに組み込む仕組みづくりに取り組んでいます。">
   <meta property="og:title" content="長野 大地 | Portfolio">
-  <meta property="og:description" content="Go・TypeScript を軸にしたバックエンドエンジニア。AI エージェントを開発フローに組み込む仕組みづくりに取り組んでいます。">
+  <meta property="og:description" content="AI エージェントを、チームの一員に。Go・TypeScript を軸にしたバックエンドエンジニアのポートフォリオです。">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f2328'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0b0d14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c5cff'/%3E%3Cstop offset='1' stop-color='%2300d4ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='800' fill='%23fff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="role">Backend Engineer · Fukuoka</p>
-      <h1>長野 大地 <span class="en">Nagano Daichi</span></h1>
-      <p class="lead">Go・TypeScript を軸に、バックエンドを中心とした Web・モバイルアプリを開発しています。いまは AI エージェントを開発フローに組み込み、チームの仕組みにすることに取り組んでいます。</p>
-      <nav class="links" aria-label="外部リンク">
-        <a class="primary" href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書を見る</a>
-        <a href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
+  <div class="bg" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div class="grid"></div></div>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top">daichi<span>.</span></a>
+      <nav aria-label="ページ内リンク">
+        <a href="#works">Works</a>
+        <a href="#writing">Writing</a>
+        <a href="#skills">Skills</a>
+        <a href="#career">Career</a>
       </nav>
     </div>
   </header>
 
-  <nav class="toc" aria-label="ページ内リンク">
-    <div class="wrap">
-      <a href="#about">About</a>
-      <a href="#works">制作物</a>
-      <a href="#writing">記事</a>
-      <a href="#skills">スキル</a>
-      <a href="#career">経歴</a>
+  <section id="top" class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span>Backend Engineer · Fukuoka</p>
+        <h1>
+          <span class="line">AI エージェントを、</span>
+          <span class="line grad">チームの一員に。</span>
+        </h1>
+        <p class="lead">長野 大地（Nagano Daichi）です。Go・TypeScript を軸に Web・モバイルアプリのバックエンドをつくりながら、Claude Code が仕様から PR まで走り切る開発フローを組み立てています。</p>
+        <div class="cta">
+          <a class="btn primary" href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書を見る <span aria-hidden="true">→</span></a>
+          <a class="btn" href="https://github.com/daichi1002" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">Zenn</a>
+        </div>
+      </div>
+
+      <div class="terminal" aria-label="Claude Code ルーティーンの動きのイメージ">
+        <div class="term-bar"><i></i><i></i><i></i><span>routine — dev-flow</span></div>
+        <pre class="term-body" id="term"></pre>
+      </div>
     </div>
-  </nav>
 
-  <main class="wrap">
-    <section id="about" class="block">
-      <h2>About</h2>
-      <p>福岡銀行で預金窓口・法人営業を経験したのち、2021 年に Web エンジニアへ転身しました。新規事業の立ち上げからレガシーシステムのリプレイスまで、要件定義・設計・実装・リリースを一貫して担当してきました。</p>
-      <p>現在は株式会社メンバーズでプロジェクトリーダーとして 3 名の開発チームを率いつつ、Claude Code を使った開発フローの自動化に取り組んでいます。2025 年からは K.S. ロジャース株式会社にも副業として参画しています。</p>
+    <div class="wrap">
+      <ul class="stats">
+        <li class="reveal"><b data-count="9">9</b><span>件</span><p>2 週間で AI の自動フローを通ったストーリー</p></li>
+        <li class="reveal"><b data-count="29">29</b><span>件</span><p>同じ期間のサブタスク</p></li>
+        <li class="reveal"><b data-count="3">3</b><span>名</span><p>リーダーとして率いる開発チーム</p></li>
+        <li class="reveal"><b>2021</b><p>銀行員から Web エンジニアへ</p></li>
+      </ul>
+    </div>
+  </section>
 
-      <div class="strengths">
-        <article>
-          <h3>AI エージェントを開発フローに組み込む</h3>
-          <p>OpenSpec で仕様を固めた後の「実装 → レビュー → PR 作成」を Claude Code のルーティーンで定期実行する仕組みを構築しました。</p>
-        </article>
-        <article>
-          <h3>課題の整理からリリースまで一貫して担う</h3>
-          <p>「ユーザーの声を集めたい」という要望から、調査・提案、要件定義、アプリ・サーバー双方の実装まで担当しました。</p>
-        </article>
-        <article>
-          <h3>運用・保守を見据えたバックエンド設計</h3>
-          <p>プッシュ通知の送信キューを SQS（DLQ 併用）へ移し、DDD・クリーンアーキテクチャで責務を分離してきました。</p>
-        </article>
+  <main>
+    <section class="block">
+      <div class="wrap">
+        <p class="eyebrow reveal">What I do</p>
+        <h2 class="reveal">得意なこと</h2>
+        <div class="strengths">
+          <article class="glass reveal">
+            <span class="num">01</span>
+            <h3>AI エージェントを、仕組みにする</h3>
+            <p>実装・レビュー・PR 作成を別々のエージェントに分担させ、状態は Jira と GitHub だけで管理。迷ったら推測せず止まる、無人でも再開できるフローを運用しています。</p>
+          </article>
+          <article class="glass reveal">
+            <span class="num">02</span>
+            <h3>「こうしたい」から、リリースまで</h3>
+            <p>「ユーザーの声を集めたい」という一言から、方法の調査・提案、要件定義、アプリとサーバーの実装までを一人で通しました。</p>
+          </article>
+          <article class="glass reveal">
+            <span class="num">03</span>
+            <h3>運用が楽になる、バックエンド</h3>
+            <p>プッシュ通知の送信キューを DB から SQS（DLQ 併用）へ。スプレッドシートを更新するだけで、お知らせの掲載から配信まで運用者が完結できるようにしました。</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="works" class="block">
-      <h2>制作物</h2>
-      <p class="note">個人で作り、公開しているものです。</p>
-      <div class="cards">
-        <article class="card">
-          <h3>Tech Digest</h3>
-          <p>無料の情報源と Claude Code で、毎朝テックニュースを集める個人用サイト。GitHub Actions が Hacker News・Zenn・GitHub Trending などから候補を集め、Claude Code のルーティーンが重複統合・分類・採点・日本語要約をして PR を作り、GitHub Pages へ公開します。PWA とプッシュ通知にも対応しています。</p>
-          <ul class="tags"><li>Python</li><li>GitHub Actions</li><li>Claude Code</li><li>PWA</li></ul>
-          <p class="card-links">
-            <a href="https://daichi1002.github.io/tech-digest/" target="_blank" rel="noopener">サイト</a>
-            <a href="https://github.com/daichi1002/tech-digest" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://zenn.dev/daichi1002/articles/ff0b7fe527a8a2" target="_blank" rel="noopener">解説記事</a>
-          </p>
-        </article>
-        <article class="card">
-          <h3>agent-skills</h3>
-          <p>自作のエージェントスキル集。Agent Skills 形式なので、Claude Code 以外のエージェント（Codex CLI、Cursor、Gemini CLI など）でも使えます。新人エンジニア向けに、大きな図と少ない文章の HTML で説明するスキルを公開しています。</p>
-          <ul class="tags"><li>Claude Code</li><li>Agent Skills</li></ul>
-          <p class="card-links">
-            <a href="https://github.com/daichi1002/agent-skills" target="_blank" rel="noopener">GitHub</a>
-          </p>
-        </article>
-        <article class="card">
-          <h3>ツーリングスポット</h3>
-          <p>バイク乗りのためのスポット共有モバイルアプリ。地図上でスポットをカテゴリ別に表示し、写真つきの投稿やレビューができます。</p>
-          <ul class="tags"><li>Expo</li><li>React Native</li><li>TypeScript</li><li>Supabase</li></ul>
-          <p class="card-links">
-            <a href="https://github.com/daichi1002/touring-app" target="_blank" rel="noopener">GitHub</a>
-          </p>
-        </article>
+      <div class="wrap">
+        <p class="eyebrow reveal">Works</p>
+        <h2 class="reveal">つくったもの</h2>
+        <div class="works">
+          <article class="work reveal featured">
+            <div class="work-visual v1" aria-hidden="true">
+              <div class="feed">
+                <span style="--w:82%"></span><span style="--w:64%"></span><span style="--w:90%"></span><span style="--w:56%"></span><span style="--w:74%"></span>
+              </div>
+              <span class="badge">毎朝 自動配信</span>
+            </div>
+            <div class="work-body">
+              <h3>Tech Digest</h3>
+              <p>毎朝、AI が選んだテックニュースが届く個人用サイト。GitHub Actions が Hacker News・Zenn・GitHub Trending などから候補を集め、Claude Code が重複をまとめて採点し、日本語で要約。PR を経て自動で公開されます。PWA とプッシュ通知にも対応。</p>
+              <ul class="tags"><li>Python</li><li>GitHub Actions</li><li>Claude Code</li><li>PWA</li></ul>
+              <p class="links">
+                <a href="https://daichi1002.github.io/tech-digest/" target="_blank" rel="noopener">サイトを見る ↗</a>
+                <a href="https://github.com/daichi1002/tech-digest" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://zenn.dev/daichi1002/articles/ff0b7fe527a8a2" target="_blank" rel="noopener">解説記事 ↗</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="work reveal">
+            <div class="work-visual v2" aria-hidden="true">
+              <code>/eli-junior</code>
+              <div class="boxes"><i></i><i></i><i></i></div>
+            </div>
+            <div class="work-body">
+              <h3>agent-skills</h3>
+              <p>自作のエージェントスキル集。Claude Code・Codex CLI・Cursor・Gemini CLI で使えます。新人エンジニア向けに「大きな図と少ない文章」の HTML で説明するスキルを公開中。</p>
+              <ul class="tags"><li>Claude Code</li><li>Agent Skills</li></ul>
+              <p class="links"><a href="https://github.com/daichi1002/agent-skills" target="_blank" rel="noopener">GitHub ↗</a></p>
+            </div>
+          </article>
+
+          <article class="work reveal">
+            <div class="work-visual v3" aria-hidden="true">
+              <span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span>
+              <svg viewBox="0 0 200 100" preserveAspectRatio="none"><path d="M10 80 C 50 20, 90 90, 130 40 S 190 30, 195 15" /></svg>
+            </div>
+            <div class="work-body">
+              <h3>ツーリングスポット</h3>
+              <p>バイク乗りのためのスポット共有アプリ。地図上でスポットをカテゴリ別に表示し、写真つきの投稿やレビューができます。</p>
+              <ul class="tags"><li>Expo</li><li>React Native</li><li>Supabase</li></ul>
+              <p class="links"><a href="https://github.com/daichi1002/touring-app" target="_blank" rel="noopener">GitHub ↗</a></p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="writing" class="block">
-      <h2>記事</h2>
-      <p class="note">Zenn で、業務で扱った設計や開発の進め方について書いています。</p>
-      <ul class="articles">
-        <li><time>2026.10</time><a href="https://zenn.dev/daichi1002/articles/feeb4b63aac7d3" target="_blank" rel="noopener">Jira と Claude Code ルーティーンで自動実装フローを作った</a></li>
-        <li><time>2026.09</time><a href="https://zenn.dev/daichi1002/articles/b5bc95c172e1fb" target="_blank" rel="noopener">OpenSpec での開発フローを作った話</a></li>
-        <li><time>2026.04</time><a href="https://zenn.dev/daichi1002/articles/ca7f7b1f1ef506" target="_blank" rel="noopener">Claude Code 導入時に個人的に実施したこと</a></li>
-        <li><time>2026.03</time><a href="https://zenn.dev/daichi1002/articles/06d63aa6ef6647" target="_blank" rel="noopener">SQS → Lambda → SNS → FCM でモバイルプッシュ通知を配信する構成について</a></li>
-        <li><time>2026.01</time><a href="https://zenn.dev/daichi1002/articles/6cf5ad6d747caa" target="_blank" rel="noopener">ポーリング型 JOB 実行システムについて</a></li>
-        <li><time>2025.09</time><a href="https://zenn.dev/daichi1002/articles/5383007c9b0d2f" target="_blank" rel="noopener">Auth0 を使用した認証について</a></li>
-        <li><time>2025.05</time><a href="https://zenn.dev/daichi1002/articles/01cebba975df35" target="_blank" rel="noopener">コマンド・クエリ責務分離（CQRS）について</a></li>
-        <li><time>2025.04</time><a href="https://zenn.dev/daichi1002/articles/56315de7e29466" target="_blank" rel="noopener">クリーンアーキテクチャの依存逆転の原則</a></li>
-        <li><time>2025.01</time><a href="https://zenn.dev/daichi1002/articles/84663eb96527e5" target="_blank" rel="noopener">スクラム開発 × オフショアチームで失敗した話</a></li>
-      </ul>
-      <p class="more"><a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">すべての記事を Zenn で見る →</a></p>
+      <div class="wrap">
+        <p class="eyebrow reveal">Writing</p>
+        <h2 class="reveal">書いていること</h2>
+        <p class="sub reveal">業務で向き合った設計や開発の進め方を、Zenn で発信しています。</p>
+        <div class="articles">
+          <a class="article glass reveal" href="https://zenn.dev/daichi1002/articles/feeb4b63aac7d3" target="_blank" rel="noopener"><span class="cat ai">AI 開発</span><h3>Jira と Claude Code ルーティーンで自動実装フローを作った</h3><time>2026.10</time></a>
+          <a class="article glass reveal" href="https://zenn.dev/daichi1002/articles/b5bc95c172e1fb" target="_blank" rel="noopener"><span class="cat ai">AI 開発</span><h3>OpenSpec での開発フローを作った話</h3><time>2026.09</time></a>
+          <a class="article glass reveal" href="https://zenn.dev/daichi1002/articles/06d63aa6ef6647" target="_blank" rel="noopener"><span class="cat infra">インフラ</span><h3>SQS → Lambda → SNS → FCM でモバイルプッシュ通知を配信する構成</h3><time>2026.03</time></a>
+          <a class="article glass reveal" href="https://zenn.dev/daichi1002/articles/5383007c9b0d2f" target="_blank" rel="noopener"><span class="cat be">認証</span><h3>Auth0 を使用した認証について</h3><time>2025.09</time></a>
+          <a class="article glass reveal" href="https://zenn.dev/daichi1002/articles/01cebba975df35" target="_blank" rel="noopener"><span class="cat arch">設計</span><h3>コマンド・クエリ責務分離（CQRS）について</h3><time>2025.05</time></a>
+          <a class="article glass reveal" href="https://zenn.dev/daichi1002/articles/56315de7e29466" target="_blank" rel="noopener"><span class="cat arch">設計</span><h3>クリーンアーキテクチャの依存逆転の原則</h3><time>2025.04</time></a>
+        </div>
+        <p class="more reveal"><a href="https://zenn.dev/daichi1002" target="_blank" rel="noopener">すべての記事を Zenn で見る →</a></p>
+      </div>
     </section>
 
     <section id="skills" class="block">
-      <h2>スキル</h2>
-      <dl class="skills">
-        <div><dt>言語</dt><dd><span class="main">Go</span><span class="main">TypeScript</span><span>Ruby</span><span>PHP</span></dd></div>
-        <div><dt>バックエンド</dt><dd><span class="main">NestJS</span><span class="main">tRPC</span><span>Ruby on Rails</span><span>Laravel</span><span>GraphQL</span></dd></div>
-        <div><dt>フロントエンド</dt><dd><span class="main">React Native</span><span class="main">Expo</span><span>Next.js</span><span>Vue.js</span><span>Nuxt.js</span></dd></div>
-        <div><dt>インフラ・DB</dt><dd><span class="main">AWS</span><span class="main">Terraform</span><span class="main">Docker</span><span class="main">MySQL</span><span class="main">PostgreSQL</span><span>GCP</span></dd></div>
-        <div><dt>AI 開発支援</dt><dd><span class="main">Claude Code</span><span class="main">OpenSpec</span><span>Cursor</span></dd></div>
-      </dl>
-      <p class="legend"><span class="main">濃い色</span> 主に使用　<span>薄い色</span> 経験あり</p>
+      <div class="wrap">
+        <p class="eyebrow reveal">Skills</p>
+        <h2 class="reveal">使っている技術</h2>
+        <div class="marquee" aria-hidden="true">
+          <div class="track">
+            <span>Go</span><span>TypeScript</span><span>NestJS</span><span>tRPC</span><span>React Native</span><span>Expo</span><span>AWS</span><span>Terraform</span><span>Docker</span><span>MySQL</span><span>PostgreSQL</span><span>Claude Code</span><span>OpenSpec</span>
+            <span>Go</span><span>TypeScript</span><span>NestJS</span><span>tRPC</span><span>React Native</span><span>Expo</span><span>AWS</span><span>Terraform</span><span>Docker</span><span>MySQL</span><span>PostgreSQL</span><span>Claude Code</span><span>OpenSpec</span>
+          </div>
+        </div>
+        <dl class="skills">
+          <div class="reveal"><dt>言語</dt><dd><span class="main">Go</span><span class="main">TypeScript</span><span>Ruby</span><span>PHP</span></dd></div>
+          <div class="reveal"><dt>バックエンド</dt><dd><span class="main">NestJS</span><span class="main">tRPC</span><span>Ruby on Rails</span><span>Laravel</span><span>GraphQL</span></dd></div>
+          <div class="reveal"><dt>フロントエンド</dt><dd><span class="main">React Native</span><span class="main">Expo</span><span>Next.js</span><span>Vue.js</span><span>Nuxt.js</span></dd></div>
+          <div class="reveal"><dt>インフラ・DB</dt><dd><span class="main">AWS</span><span class="main">Terraform</span><span class="main">Docker</span><span class="main">MySQL</span><span class="main">PostgreSQL</span><span>GCP</span></dd></div>
+          <div class="reveal"><dt>AI 開発支援</dt><dd><span class="main">Claude Code</span><span class="main">OpenSpec</span><span>Cursor</span></dd></div>
+        </dl>
+        <p class="legend"><span class="main">主に使用</span><span>経験あり</span></p>
+      </div>
     </section>
 
     <section id="career" class="block">
-      <h2>経歴</h2>
-      <ol class="career">
-        <li>
-          <time>2025.02 – 現在</time>
-          <div><h3>K.S. ロジャース株式会社（副業）</h3><p>バックエンドエンジニアとして、中古車オークションシステムのリプレイス（Go）と、IP 権利取引プラットフォームの新規開発（Laravel）を担当。</p></div>
-        </li>
-        <li>
-          <time>2023.04 – 現在</time>
-          <div><h3>株式会社メンバーズ</h3><p>会員・ポイントアプリ開発のプロジェクトリーダー（3 名）。電力アプリ、海外向けデリバリー事業、医療系システムなどのバックエンド・アプリ開発を担当。</p></div>
-        </li>
-        <li>
-          <time>2021.02 – 2023.03</time>
-          <div><h3>株式会社Vitalize</h3><p>キャッシュレス決済サービス、見積書作成システム、ハウスクリーニングサービス基幹システムの開発を担当。</p></div>
-        </li>
-        <li>
-          <time>2017.04 – 2020.09</time>
-          <div><h3>株式会社福岡銀行</h3><p>預金窓口業務と法人営業を担当。</p></div>
-        </li>
-      </ol>
-      <p class="more"><a href="https://resume-au9.pages.dev" target="_blank" rel="noopener">案件ごとの詳細は職務経歴書へ →</a></p>
+      <div class="wrap">
+        <p class="eyebrow reveal">Career</p>
+        <h2 class="reveal">ここまでの道のり</h2>
+        <ol class="timeline">
+          <li class="reveal now">
+            <time>2025.02 — 現在</time>
+            <h3>K.S. ロジャース株式会社 <small>副業</small></h3>
+            <p>中古車オークションシステムのリプレイス（Go・DDD）と、IP 権利取引プラットフォームの新規開発（Laravel）。</p>
+          </li>
+          <li class="reveal now">
+            <time>2023.04 — 現在</time>
+            <h3>株式会社メンバーズ</h3>
+            <p>会員・ポイントアプリのプロジェクトリーダー。電力アプリ、海外向けデリバリー事業、医療系システムのバックエンド・アプリ開発。</p>
+          </li>
+          <li class="reveal">
+            <time>2021.02 — 2023.03</time>
+            <h3>株式会社Vitalize</h3>
+            <p>キャッシュレス決済、見積書作成システム、ハウスクリーニングの基幹システム。エンジニアとしての出発点。</p>
+          </li>
+          <li class="reveal">
+            <time>2017.04 — 2020.09</time>
+            <h3>株式会社福岡銀行</h3>
+            <p>預金窓口業務と法人営業。業務とお客さまの側から、システムを見てきました。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block final">
+      <div class="wrap">
+        <div class="final-card reveal">
+          <h2>もっと詳しく知りたい方へ</h2>
+          <p>案件ごとの役割・担当・成果は、職務経歴書にまとめています。</p>
+          <a class="btn primary big" href="https://resume-au9.pages.dev" target="_blank" rel="noopener">職務経歴書を見る <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="wrap">
-      <p>© 長野 大地</p>
-    </div>
-  </footer>
+  <footer class="footer"><div class="wrap">© Nagano Daichi</div></footer>
+
+  <script>
+    // ターミナルのタイプ表示
+    const lines = [
+      ["$ ", "claude routine run dev-flow", "cmd"],
+      ["", "→ Jira から次のストーリーを取得", "dim"],
+      ["", "✓ OpenSpec の仕様を読み込み", "ok"],
+      ["", "✓ 実装エージェント: 実装完了", "ok"],
+      ["", "✓ レビューエージェント: 指摘を反映", "ok"],
+      ["", "✓ Pull Request を作成", "ok"],
+      ["", "? 判断に迷う箇所 → Jira にコメントして停止", "warn"],
+      ["", "", ""],
+      ["$ ", "_", "cmd"],
+    ];
+    const term = document.getElementById("term");
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const render = (n, partial) => {
+      term.innerHTML = lines.slice(0, n).map(([p, t, c]) => `<span class="${c}"><span class="p">${p}</span>${t}</span>`).join("\n") + (partial ?? "");
+    };
+    if (reduce) { render(lines.length); } else {
+      let i = 0;
+      const next = () => {
+        if (i >= lines.length) { setTimeout(() => { i = 0; next(); }, 4000); return; }
+        const [p, t, c] = lines[i];
+        if (c === "cmd" && t !== "_") {
+          let k = 0;
+          const type = () => {
+            render(i, (i ? "\n" : "") + `<span class="cmd"><span class="p">${p}</span>${t.slice(0, k)}<i class="caret"></i></span>`);
+            if (k++ < t.length) setTimeout(type, 45); else { i++; setTimeout(next, 350); }
+          };
+          type();
+        } else if (t === "_") {
+          render(i, (i ? "\n" : "") + `<span class="cmd"><span class="p">$ </span><i class="caret"></i></span>`);
+          i++; setTimeout(next, 0);
+        } else { i++; render(i); setTimeout(next, 520); }
+      };
+      next();
+    }
+
+    // スクロールで表示
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add("in");
+      const b = e.target.querySelector("b[data-count]");
+      if (b && !reduce) {
+        const to = +b.dataset.count; let v = 0;
+        const step = () => { v++; b.textContent = v; if (v < to) setTimeout(step, Math.max(25, 600 / to)); };
+        b.textContent = 0; step();
+      }
+      io.unobserve(e.target);
+    }), { threshold: 0.15 });
+    document.querySelectorAll(".reveal").forEach((el, i) => { el.style.transitionDelay = `${(i % 3) * 80}ms`; io.observe(el); });
+
+    // カードのスポットライト
+    document.querySelectorAll(".glass, .work").forEach((el) => el.addEventListener("pointermove", (ev) => {
+      const r = el.getBoundingClientRect();
+      el.style.setProperty("--mx", `${ev.clientX - r.left}px`);
+      el.style.setProperty("--my", `${ev.clientY - r.top}px`);
+    }));
+  </script>
 </body>
 </html>
