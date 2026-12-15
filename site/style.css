@@ -77,31 +77,6 @@ a { color: var(--accent); }
 }
 .summary p { margin: 0 0 12px; }
 
-/* strengths */
-.strengths { display: grid; gap: 14px; }
-.strength {
-  position: relative;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 20px 22px 14px 64px;
-}
-.strength-no {
-  position: absolute;
-  left: 20px;
-  top: 20px;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-weight: 700;
-  text-align: center;
-  line-height: 30px;
-}
-.strength h3 { margin: 0 0 6px; font-size: 17px; line-height: 1.6; }
-.strength ul { margin: 0; padding-left: 1.2em; color: var(--muted); font-size: 14px; }
-
 /* tables */
 .table-scroll, .timeline-scroll { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; background: var(--surface); font-size: 14px; }
@@ -163,8 +138,6 @@ th { color: var(--muted); font-weight: 500; font-size: 13px; }
   .hero { padding: 40px 0 28px; }
   .hero h1 { font-size: 28px; }
   .name-en { display: block; margin: 2px 0 0; }
-  .strength { padding: 16px 16px 10px 54px; }
-  .strength-no { left: 14px; top: 16px; }
   .project { padding: 16px; }
 }
 
@@ -176,6 +149,6 @@ th { color: var(--muted); font-weight: 500; font-size: 13px; }
   .hero { background: none; color: var(--text); padding: 0 0 8px; border-bottom: 2px solid var(--accent); }
   .hero-links a { color: var(--text); border-color: var(--line); }
   .block { padding-top: 18px; }
-  .project, .strength { break-inside: avoid; box-shadow: none; }
+  .project { break-inside: avoid; box-shadow: none; }
   a { text-decoration: none; }
 }
