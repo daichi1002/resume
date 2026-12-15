@@ -59,14 +59,6 @@ const periodOf = (title) => {
   return m ? { name: m[1], period: m[2] } : { name: title, period: "" };
 };
 
-// 強み
-const strengths = splitBy(get("強み"), 3)
-  .items.map(({ title, body }) => {
-    const [, no, text] = title.match(/^(\d+)\.\s*(.*)$/) ?? [null, "", title];
-    return `<article class="strength"><span class="strength-no">${no}</span><h3>${inline(text)}</h3>${md(body)}</article>`;
-  })
-  .join("\n");
-
 // 職務経歴詳細
 const renderProject = ({ title, body }) => {
   const { name, period } = periodOf(title);
@@ -117,7 +109,6 @@ const careers = splitBy(get("職務経歴詳細"), 3)
 
 const nav = [
   ["summary", "職務要約"],
-  ["strengths", "強み"],
   ["skills", "スキル"],
   ["career", "職務経歴"],
   ["next", "今後挑戦したいこと"],
@@ -148,7 +139,6 @@ const html = `<!doctype html>
 <nav class="toc"><div class="wrap">${nav.map(([id, t]) => `<a href="#${id}">${t}</a>`).join("")}</div></nav>
 <main class="wrap">
   <section id="summary" class="block summary"><h2>職務要約</h2>${md(get("職務要約"))}</section>
-  <section id="strengths" class="block"><h2>強み</h2><div class="strengths">${strengths}</div></section>
   <section id="skills" class="block"><h2>スキル</h2><div class="table-scroll">${md(get("スキル"))}</div></section>
   <section class="block timeline"><h2>経歴タイムライン</h2><div class="timeline-scroll">${get("経歴タイムライン")}</div></section>
   <section id="career" class="block"><h2>職務経歴</h2>${careers}</section>
