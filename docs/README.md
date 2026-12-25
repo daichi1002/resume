@@ -8,7 +8,6 @@
 | -------- | -------------------------------------------- |
 | 氏名     | 長野 大地（Nagano Daichi）                   |
 | 居住地   | 福岡県                                       |
-| 最終学歴 | 国立大学 卒業                                |
 | Zenn     | [@daichi1002](https://zenn.dev/daichi1002)   |
 | GitHub   | [@daichi1002](https://github.com/daichi1002) <br> [@daichi-nagano-4709](https://github.com/daichi-nagano-4709) |
 
