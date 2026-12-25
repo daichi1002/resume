@@ -140,7 +140,6 @@ const html = `<!doctype html>
 <main class="wrap">
   <section id="summary" class="block summary"><h2>職務要約</h2>${md(get("職務要約"))}</section>
   <section id="skills" class="block"><h2>スキル</h2><div class="table-scroll">${md(get("スキル"))}</div></section>
-  <section class="block timeline"><h2>経歴タイムライン</h2><div class="timeline-scroll">${get("経歴タイムライン")}</div></section>
   <section id="career" class="block"><h2>職務経歴</h2>${careers}</section>
   <section id="next" class="block"><h2>今後挑戦したいこと</h2>${md(get("今後挑戦したいこと"))}</section>
 </main>
