@@ -13,4 +13,6 @@ module.exports = {
     "footerTemplate": "<section>\n  <div>\n    <span class=\"pageNumber\"></span>\n    / <span class=\"totalPages\"></span>\n  </div>\n</section>"
   },
   stylesheet_encoding: "utf-8",
+  // Puppeteer 専用の Chrome ではなく、インストール済みの Chrome を使う
+  launch_options: { channel: "chrome" },
 };
