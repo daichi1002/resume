@@ -33,43 +33,6 @@
 
 ---
 
-## 経歴タイムライン
-
-<svg viewBox="0 0 860 285" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family: 'Noto Sans Japanese', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;">
-  <g stroke="#e2e2e2" stroke-width="1">
-    <line x1="20" y1="20" x2="20" y2="250" />
-    <line x1="180" y1="20" x2="180" y2="250" />
-    <line x1="340" y1="20" x2="340" y2="250" />
-    <line x1="500" y1="20" x2="500" y2="250" />
-    <line x1="660" y1="20" x2="660" y2="250" />
-    <line x1="820" y1="20" x2="820" y2="250" />
-  </g>
-  <g font-size="11" fill="#888">
-    <text x="20" y="265" text-anchor="middle">2017</text>
-    <text x="180" y="265" text-anchor="middle">2019</text>
-    <text x="340" y="265" text-anchor="middle">2021</text>
-    <text x="500" y="265" text-anchor="middle">2023</text>
-    <text x="660" y="265" text-anchor="middle">2025</text>
-    <text x="820" y="265" text-anchor="middle">2027</text>
-  </g>
-  <line x1="817" y1="15" x2="817" y2="250" stroke="#e53e3e" stroke-width="1.5" stroke-dasharray="4,3" />
-  <text x="817" y="12" text-anchor="middle" font-size="10" fill="#e53e3e">現在</text>
-  <text x="40" y="34" font-size="12" font-weight="600" fill="#333">福岡銀行</text>
-  <rect x="40" y="40" width="273" height="14" rx="3" fill="#a0aec0" />
-  <text x="40" y="68" font-size="10" fill="#888">2017/04〜2020/09</text>
-  <text x="347" y="94" font-size="12" font-weight="600" fill="#333">Vitalize</text>
-  <rect x="347" y="100" width="167" height="14" rx="3" fill="#718096" />
-  <text x="347" y="128" font-size="10" fill="#888">2021/02〜2023/03</text>
-  <text x="520" y="154" font-size="12" font-weight="600" fill="#333">メンバーズ（本業）</text>
-  <rect x="520" y="160" width="297" height="14" rx="3" fill="#2b6cb0" />
-  <text x="520" y="188" font-size="10" fill="#888">2023/04〜現在</text>
-  <text x="667" y="214" font-size="12" font-weight="600" fill="#333">K.S. ロジャース（副業）</text>
-  <rect x="667" y="220" width="150" height="14" rx="3" fill="#38a169" />
-  <text x="667" y="248" font-size="10" fill="#888">2025/02〜現在</text>
-</svg>
-
----
-
 ## 職務経歴詳細
 
 ### 株式会社メンバーズ（2023/04〜現在・本業）
