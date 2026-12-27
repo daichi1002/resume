@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Daichi Nagano - Resume</title>
+<style>
+@page { size: A4; margin: 15mm; }
+body { margin: 0; font: 8.7pt/1.42 Verdana, "DejaVu Sans", Arial, sans-serif; color: #1a1a1a; }
+h1 { font-size: 20pt; margin: 0 0 3pt; }
+.contact { color: #444; margin: 0; }
+a { color: inherit; text-decoration: none; }
+h2 { font-size: 10.5pt; letter-spacing: .5pt; border-bottom: 1.2pt solid #222; padding-bottom: 2pt; margin: 11pt 0 5pt; break-after: avoid; }
+p { margin: 0; }
+table { border-collapse: collapse; }
+th { text-align: left; padding: 1pt 10pt 1pt 0; white-space: nowrap; vertical-align: top; }
+td { padding: 1pt 0; }
+.job { display: flex; justify-content: space-between; font-weight: bold; margin-top: 7pt; break-after: avoid; }
+.role { font-style: italic; color: #333; break-after: avoid; }
+.about { color: #555; break-after: avoid; }
+ul { margin: 2pt 0; padding-left: 13pt; }
+li { margin: 1.5pt 0; }
+li li { list-style: circle; }
+.tech { color: #555; font-size: 8pt; }
+</style>
+</head>
+<body>
+<h1>Daichi Nagano</h1>
+<p class="contact">Software Engineer (Backend / Mobile) · Fukuoka, Japan<br>
+GitHub: <a href="https://github.com/daichi1002">github.com/daichi1002</a> · Zenn: <a href="https://zenn.dev/daichi1002">zenn.dev/daichi1002</a> · Resume (Japanese): <a href="https://daichi1002.github.io/resume/">daichi1002.github.io/resume</a></p>
+
+<h2>SUMMARY</h2>
+<p>Software engineer with about 6 years of experience building web and mobile products, primarily with Go and TypeScript on the backend. Experienced in both new product development and legacy system replacement, and has taken several features from requirements definition through to release. Currently a project leader of a 3-person development team, improving the development workflow with AI coding agents (Claude Code). Native Japanese speaker with a prior career in banking, including customer-facing and corporate sales roles that required formal business Japanese (keigo).</p>
+
+<h2>SKILLS</h2>
+<table>
+<tr><th>Languages</th><td>Go, TypeScript (primary); Ruby, PHP</td></tr>
+<tr><th>Backend</th><td>NestJS, tRPC (primary); Ruby on Rails, Laravel, GraphQL</td></tr>
+<tr><th>Frontend / Mobile</th><td>React Native, Expo (primary); React, Next.js, Vue.js, Nuxt.js</td></tr>
+<tr><th>Infra / DB</th><td>AWS, Terraform, Docker, MySQL, PostgreSQL (primary); GCP</td></tr>
+<tr><th>AI tooling</th><td>Claude Code, OpenSpec (spec-driven development); Cursor</td></tr>
+<tr><th>Other</th><td>Jira, GitHub, Auth0, Scrum</td></tr>
+<tr><th>Spoken languages</th><td>Japanese (native)</td></tr>
+</table>
+
+<h2>EXPERIENCE</h2>
+<div class="job"><span>Members Co., Ltd.</span><span>Apr 2023 – Present</span></div>
+<div class="role">Project Leader / Backend &amp; Mobile Engineer (full-time)</div>
+<div class="about">Digital marketing and digital service development for large enterprises; 3,005 employees (as of Sep 2026)</div>
+<ul>
+<li><b>Sustainability membership &amp; points app</b> (Jul 2026–present): Lead a 3-person team; manage tasks, align specs with business stakeholders, and develop the backend and app.
+<ul>
+<li>Single-handedly built a workflow in which scheduled Claude Code agents take specs written in OpenSpec through implementation, AI review, and pull request creation. Weekly pull requests across the team rose from 11.2 to 24 (about 2.1x).</li>
+<li>Split implementation and review across separate agents and models. Agents stop and comment on Jira instead of guessing, and progress is tracked in Jira and GitHub.</li>
+<li>Defined metrics for speed, quality, and rework so that the scope given to AI is decided by data. Built a dashboard that collects review wait time, bug counts, and design rework from GitHub and Jira every week, and proposed a process that sets target values and stop criteria before trying each improvement.</li>
+<li>People currently review and merge every pull request; exploring how to gradually widen the range that can be merged with AI review alone.</li>
+<li>Shipped My Page (profile, point balance and history, badges) and membership flows; set up weekly summaries of merged pull requests and scheduled AI security checks.</li>
+</ul></li>
+<li><b>B2C electricity app</b> (Jan–Jul 2026): Backend, app, and infrastructure development for a new product.
+<ul>
+<li>Planned and shipped an in-app survey feature, from researching how to collect feedback through to release.</li>
+<li>Proposed improvements based on survey and Firebase Analytics data using working prototypes; some were adopted.</li>
+<li>Built an announcement and push-notification system that operators run on their own from a spreadsheet.</li>
+<li>Designed push delivery on SQS with a DLQ, avoiding the database load and custom retry logic that a DB-based queue had caused in an earlier, separate app.</li>
+<li>Standardized the spec-driven development workflow for the mobile team.</li>
+</ul></li>
+<li><b>Electric motorbike rental &amp; fleet management MVP</b> (overseas market, Jan–Mar 2025): Full-stack development of an MVP to test a business renting battery-swap electric motorbikes to ride-hailing drivers, in parallel with the last-mile delivery project. Built an admin console, from the Next.js UI to the NestJS API, for managing vehicle rentals and returns and battery charge, location, and quantity. Automated template-based Jira ticket creation and story-point aggregation.</li>
+<li><b>Last-mile delivery platform</b> (Africa-focused, Aug 2023–Mar 2025): Handled requirements, screen design, and DB design for an inventory management system released on schedule. Defined the Go project structure and built shared components such as error handling and logging so that team members could start contributing smoothly. Automated loading of about 1,000 initial records from spreadsheets to production.</li>
+<li><b>Healthcare system</b> (Apr–Aug 2023): API development with Go and GraphQL, unit testing.</li>
+</ul>
+<p class="tech">NestJS / TypeScript / tRPC / React Native / Expo / Next.js / Go / GraphQL / AWS / Terraform / Docker / MySQL / PostgreSQL / Claude Code / OpenSpec</p>
+
+<div class="job"><span>K.S. Rogers Inc.</span><span>Feb 2025 – Sep 2026</span></div>
+<div class="role">Backend Engineer (part-time contract)</div>
+<div class="about">Business launch and system development support for startups to large enterprises; AI-driven business transformation</div>
+<ul>
+<li><b>IP rights trading platform</b> (Apr–Sep 2026): Backend development in Laravel, DB design and migrations, code review; separated responsibilities into UseCase / Action / Gateway layers for maintainability and future in-house development.</li>
+<li><b>Used-car auction system replacement</b> (Feb 2025–Feb 2026): DB and API design from specs and Figma, API development with DDD and clean architecture (context-based module separation), Auth0 environment managed as code with Terraform, code review.</li>
+</ul>
+<p class="tech">Go / PHP / Laravel / React / MySQL / Docker / Auth0 / Terraform / AWS / Claude Code / Cursor</p>
+
+<div class="job"><span>Vitalize Inc.</span><span>Feb 2021 – Mar 2023</span></div>
+<div class="role">Software Engineer</div>
+<div class="about">Contract web application development, DX and IT consulting, regional revitalization</div>
+<ul>
+<li>Cashless payment service: batch processing and non-functional testing (Go, GCP, MySQL).</li>
+<li>Quotation system: new admin UI (TypeScript, Vue.js, Nuxt.js, GraphQL).</li>
+<li>House-cleaning service core system: API features, bug fixes, maintenance (Ruby on Rails, AWS, MySQL).</li>
+</ul>
+
+<div class="job"><span>The Bank of Fukuoka, Ltd.</span><span>Apr 2017 – Sep 2020</span></div>
+<div class="role">Deposit Services &amp; Corporate Sales</div>
+<div class="about">Regional bank based in Fukuoka Prefecture (Fukuoka Financial Group)</div>
+<ul>
+<li>Handled deposit counter operations and corporate sales; extensive formal business communication with customers in Japanese.</li>
+</ul>
+
+<h2>EDUCATION</h2>
+<p>Bachelor’s degree, national university in Japan</p>
+</body>
+</html>
